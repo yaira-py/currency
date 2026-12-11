@@ -1,0 +1,15 @@
+
+
+def main():
+    print('convert US dollars to pounds sterling')
+    print()
+
+    dollars= eval(input('enter amount in dollars: '))
+
+    pounds= convert_to_pounds(dollars)
+    print(f'That is {pounds:.2f}, Pounds')
+
+
+convert_to_pounds=lambda dollars: dollars*0.7693
+
+main()
